@@ -1,16 +1,21 @@
-## Hi there 👋
+## Popular repositories
 
-<!--
-**zapek/zapek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Xeres](https://github.com/zapek/Xeres): a Friend-to-Friend, decentralized and secure application for communication and sharing
 
-Here are some ideas to get you started:
+[Xeres Android](https://github.com/zapek/Xeres-Android): the Android mobile client for the previously mentionned application
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Chatserver](https://github.com/zapek/Chatserver): a chat server for Retroshare
+
+[SubmarineReader](https://github.com/zapek/SubmarineReader): Android app to synchronize to and display any Wordpress blog site
+
+## Amiga repositories
+
+[Voyager](https://github.com/zapek/Voyager): A Web Browser for Amiga computers
+
+[VFlash](https://github.com/zapek/VFlash): A Flash plugin for Amiga computers running the Voyager browser
+
+[VSSL](https://github.com/zapek/VSSL): The SSL Library for the Voyager Web Browser
+
+[vat](https://github.com/zapek/vat): A shared library for Vapor applications, used by Voyager
+
+[libmath64](https://github.com/zapek/libmath64): A SAS/C math linklib with 64-bit support
