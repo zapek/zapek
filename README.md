@@ -10,6 +10,8 @@
 
 ## Amiga repositories
 
+[Ambient](https://github.com/zapek/Ambient): The desktop environment of MorphOS
+
 [Voyager](https://github.com/zapek/Voyager): A Web Browser for Amiga computers
 
 [VFlash](https://github.com/zapek/VFlash): A Flash plugin for Amiga computers running the Voyager browser
