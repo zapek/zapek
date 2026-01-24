@@ -8,7 +8,7 @@
 
 [SubmarineReader](https://github.com/zapek/SubmarineReader): Android app to synchronize to and display any Wordpress blog site
 
-## Amiga repositories
+## Old Amiga repositories
 
 [Ambient](https://github.com/zapek/Ambient): The desktop environment of MorphOS
 
